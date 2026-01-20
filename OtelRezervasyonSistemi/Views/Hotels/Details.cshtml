@@ -1,0 +1,23 @@
+﻿@model OtelRezervasyonSistemi.Models.Hotel
+
+<h2>Otel Detayı</h2>
+
+<p><strong>Ad:</strong> @Model.Name</p>
+<p><strong>Şehir:</strong> @Model.City</p>
+<p><strong>Adres:</strong> @Model.Address</p>
+<p><strong>Açıklama:</strong> @Model.Description</p>
+
+@if (!string.IsNullOrEmpty(Model.ImagePath))
+{
+    <img src="~/images/@Model.ImagePath" width="300" style="border:1px solid #ccc; padding:5px;" />
+}
+else
+{
+    <p><em>Resim Yok</em></p>
+}
+
+<br />
+<br />
+<a asp-action="Index" class="btn btn-secondary">Geri Dön</a>
+<a asp-action="Edit" asp-route-id="@Model.HotelId" class="btn btn-warning">Düzenle</a>
+

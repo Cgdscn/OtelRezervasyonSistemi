@@ -1,0 +1,19 @@
+﻿@model OtelRezervasyonSistemi.Models.Room
+
+<h2>Oda Sil</h2>
+
+<p>
+    <strong>@Model.RoomNumber</strong> numaralı oda silinsin mi?
+</p>
+
+@if (!string.IsNullOrEmpty(Model.ImagePath))
+{
+    <img src="@Model.ImagePath" width="200" />
+}
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="RoomId" />
+    <button type="submit" class="btn btn-danger">Sil</button>
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+</form>
+

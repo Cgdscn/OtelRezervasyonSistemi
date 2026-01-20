@@ -1,0 +1,11 @@
+﻿@model OtelRezervasyonSistemi.Models.Reservation
+
+<h2>Rezervasyon Detayı</h2>
+
+<p><strong>Müşteri:</strong> @Model.Customer?.FullName</p>
+<p><strong>Oda:</strong> @Model.Room?.RoomNumber</p>
+<p><strong>Giriş Tarihi:</strong> @Model.CheckInDate.ToShortDateString()</p>
+<p><strong>Çıkış Tarihi:</strong> @Model.CheckOutDate.ToShortDateString()</p>
+
+<a asp-action="Index">Geri Dön</a>
+

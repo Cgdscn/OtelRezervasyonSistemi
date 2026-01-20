@@ -1,0 +1,16 @@
+﻿@model OtelRezervasyonSistemi.Models.Reservation
+
+<h2>Rezervasyon Sil</h2>
+
+<p>
+    <strong>@Model.Customer?.FullName</strong> müşterisinin
+    <strong>@Model.Room?.RoomNumber</strong> numaralı odası için yaptığı
+    rezervasyon silinsin mi?
+</p>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="ReservationId" />
+    <button type="submit" class="btn btn-danger">Sil</button>
+    <a asp-action="Index" class="btn btn-secondary">İptal</a>
+</form>
+

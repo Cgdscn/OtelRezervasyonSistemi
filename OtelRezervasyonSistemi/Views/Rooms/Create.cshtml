@@ -1,0 +1,40 @@
+﻿@model OtelRezervasyonSistemi.ViewModels.RoomViewModel
+
+<h2>Oda Ekle</h2>
+
+<form asp-action="Create"
+      method="post"
+      enctype="multipart/form-data">
+
+    <div class="form-group">
+        <label>Oda No</label>
+        <input asp-for="Room.RoomNumber" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Kapasite</label>
+        <input asp-for="Room.Capacity" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Fiyat</label>
+        <input asp-for="Room.Price" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Otel</label>
+        <select asp-for="Room.HotelId"
+                asp-items="Model.HotelList"
+                class="form-control">
+            <option value="">Otel Seçiniz</option>
+        </select>
+    </div>
+
+    <div class="form-group">
+        <label>Oda Fotoğrafı</label>
+        <input asp-for="ImageFile" type="file" class="form-control" />
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+</form>

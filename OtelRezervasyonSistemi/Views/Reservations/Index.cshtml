@@ -1,0 +1,223 @@
+﻿@model IEnumerable<OtelRezervasyonSistemi.Models.Reservation>
+
+@{
+    ViewData["Title"] = "Rezervasyonlar";
+}
+
+<style>
+    /* --- SAYFA BAŞLIĞI --- */
+    .page-header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 30px;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #e0e0e0;
+    }
+
+    .page-title {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.2rem;
+        color: #1a1a1a;
+        font-weight: 700;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+        margin: 0;
+    }
+
+    /* --- TABLO TASARIMI --- */
+    .luxury-table-container {
+        background: #fff;
+        border-radius: 6px;
+        /* Daha hafif, modern gölge */
+        box-shadow: 0 4px 20px rgba(0,0,0,0.03);
+        border: 1px solid #eaecf0;
+        overflow: hidden;
+    }
+
+    .table-luxury {
+        margin-bottom: 0;
+        width: 100%;
+        border-collapse: separate;
+        border-spacing: 0;
+    }
+
+        /* Tablo Başlığı: Siyah Zemin, Beyaz Yazı (Altın Yok) */
+        .table-luxury thead {
+            background-color: #1a1a1a;
+            color: #ffffff;
+        }
+
+        .table-luxury th {
+            font-family: 'Montserrat', sans-serif; /* Okunabilirlik için Sans-Serif'e döndük */
+            font-size: 0.85rem;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            padding: 15px 25px;
+            border: none;
+            opacity: 0.9;
+        }
+
+        /* Tablo Satırları */
+        .table-luxury tbody tr {
+            transition: background-color 0.2s;
+            border-bottom: 1px solid #f2f2f2;
+        }
+
+            .table-luxury tbody tr:hover {
+                background-color: #f9fafb; /* Çok hafif gri */
+            }
+
+        .table-luxury td {
+            padding: 20px 25px;
+            vertical-align: middle;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.95rem;
+            color: #4a4a4a;
+            border-top: 1px solid #f0f0f0;
+        }
+
+    /* --- ÖZEL ELEMANLAR --- */
+
+    .hotel-name {
+        font-weight: 600;
+        color: #1a1a1a;
+        font-size: 1rem;
+        font-family: 'Cormorant Garamond', serif; /* Sadece isimde şık font */
+    }
+
+    /* Oda Rozeti: Altın yerine Minimal Gri */
+    .badge-room {
+        background-color: #f2f4f7; /* Buz grisi */
+        color: #344054;
+        padding: 5px 10px;
+        border-radius: 6px;
+        font-weight: 600;
+        font-size: 0.9rem;
+        border: 1px solid #d0d5dd;
+    }
+
+    /* --- BUTONLAR --- */
+
+    /* Yeni Rezervasyon: Simsiyah ve Minimal */
+    .btn-create-new {
+        background-color: #1a1a1a;
+        color: #fff;
+        padding: 10px 20px;
+        font-weight: 500;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.9rem;
+        border-radius: 4px;
+        text-decoration: none;
+        transition: all 0.3s;
+        border: 1px solid #1a1a1a;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+    }
+
+        .btn-create-new:hover {
+            background-color: #fff;
+            color: #1a1a1a;
+            /* Hover'da çok ince bir altın dokunuş (sadece kenarlık) */
+            border-color: #D4AF37;
+        }
+
+    /* İşlem Butonları: Renksiz, Sadece İkon */
+    .btn-action {
+        width: 32px;
+        height: 32px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        border-radius: 4px;
+        margin-left: 4px;
+        transition: all 0.2s;
+        color: #667085; /* Gri ikonlar */
+        background: transparent;
+        border: 1px solid transparent;
+    }
+
+        .btn-action:hover {
+            background-color: #f2f4f7;
+            color: #1a1a1a;
+        }
+
+        /* İkonlara özel hover renkleri */
+        .btn-action.edit:hover {
+            color: #D4AF37;
+            border-color: #D4AF37;
+        }
+        /* Düzenle: Altın */
+        .btn-action.delete:hover {
+            color: #d92d20;
+            border-color: #feccd1;
+            background: #fef3f2;
+        }
+    /* Sil: Kırmızı */
+
+</style>
+
+<div class="page-header">
+    <h2 class="page-title">Rezervasyon Yönetimi</h2>
+    <a asp-action="Create" class="btn-create-new">
+        <i class="fas fa-plus"></i> Yeni Kayıt
+    </a>
+</div>
+
+<div class="luxury-table-container">
+    <table class="table table-luxury">
+        <thead>
+            <tr>
+                <th>Otel Adı</th>
+                <th>Misafir</th>
+                <th>Oda No</th>
+                <th>Giriş Tarihi</th>
+                <th>Çıkış Tarihi</th>
+                <th class="text-end">İşlemler</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var item in Model)
+            {
+                <tr>
+                    <td>
+                        <div class="hotel-name">@item.Room?.Hotel?.Name</div>
+                    </td>
+
+                    <td>
+                        <span style="font-weight: 500;">@item.Customer?.FullName</span>
+                    </td>
+
+                    <td>
+                        <span class="badge-room">NO. @item.Room?.RoomNumber</span>
+                    </td>
+
+                    <td>@item.CheckInDate.ToString("dd.MM.yyyy")</td>
+                    <td>@item.CheckOutDate.ToString("dd.MM.yyyy")</td>
+
+                    <td class="text-end">
+                        <a asp-action="Details" asp-route-id="@item.ReservationId" class="btn-action" title="Detay">
+                            <i class="fas fa-eye"></i>
+                        </a>
+                        <a asp-action="Edit" asp-route-id="@item.ReservationId" class="btn-action edit" title="Düzenle">
+                            <i class="fas fa-pen"></i>
+                        </a>
+                        <a asp-action="Delete" asp-route-id="@item.ReservationId" class="btn-action delete" title="Sil">
+                            <i class="fas fa-trash-alt"></i>
+                        </a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+
+    @if (!Model.Any())
+    {
+        <div class="text-center py-5">
+            <p class="text-muted">Görüntülenecek rezervasyon bulunamadı.</p>
+        </div>
+    }
+</div>

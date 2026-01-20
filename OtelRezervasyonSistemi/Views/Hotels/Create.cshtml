@@ -1,0 +1,35 @@
+﻿@model OtelRezervasyonSistemi.Models.Hotel
+
+<h2>Otel Ekle</h2>
+<div asp-validation-summary="All" class="text-danger"></div>
+
+<form asp-action="Create" method="post" enctype="multipart/form-data">
+
+    <div class="form-group">
+        <label>Otel Adı</label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Şehir</label>
+        <input asp-for="City" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Adres</label>
+        <input asp-for="Address" class="form-control" />
+    </div>
+
+    <div class="form-group">
+        <label>Açıklama</label>
+        <textarea asp-for="Description" class="form-control"></textarea>
+    </div>
+
+    <div class="form-group">
+        <label>Otel Resmi</label>
+        <input type="file" name="imageFile" class="form-control" />
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+</form>

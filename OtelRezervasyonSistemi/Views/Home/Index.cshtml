@@ -1,0 +1,195 @@
+﻿@{
+    ViewData["Title"] = "Majestic Panel";
+}
+
+<style>
+    /* --- Full Genişlik Hero Alanı --- */
+    .cinematic-hero {
+        position: relative;
+        height: 500px;
+        margin-left: -50vw; /* Ekranın dışına taşır */
+        margin-right: -50vw;
+        left: 50%;
+        right: 50%;
+        width: 100vw;
+        background-image: linear-gradient(rgba(15, 18, 22, 0.6), rgba(15, 18, 22, 0.9)), url('https://images.unsplash.com/photo-1578683010236-d716f9a3f461?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80');
+        background-size: cover;
+        background-position: center;
+        background-attachment: fixed; /* Parallax Efekti */
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        text-align: center;
+        color: #fff;
+        border-bottom: 5px solid #D4AF37;
+    }
+
+    .hero-content {
+        max-width: 800px;
+        padding: 20px;
+        animation: fadeIn 1.5s ease-out;
+    }
+
+    .brand-title {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 4.5rem;
+        font-weight: 700;
+        color: #D4AF37;
+        text-shadow: 0 5px 15px rgba(0,0,0,0.5);
+        letter-spacing: 5px;
+        margin-bottom: 10px;
+        line-height: 1;
+    }
+
+    .brand-subtitle {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 1rem;
+        text-transform: uppercase;
+        letter-spacing: 4px;
+        color: rgba(255,255,255,0.8);
+        border-top: 1px solid rgba(212, 175, 55, 0.5);
+        border-bottom: 1px solid rgba(212, 175, 55, 0.5);
+        padding: 10px 0;
+        display: inline-block;
+        margin-top: 10px;
+    }
+
+    /* --- Üstüne Binen Yüzen Kartlar --- */
+    .floating-stats {
+        display: flex;
+        justify-content: center;
+        gap: 30px;
+        margin-top: -60px; /* Resmin üzerine çıksın */
+        position: relative;
+        z-index: 10;
+        padding: 0 20px;
+        flex-wrap: wrap;
+    }
+
+    .glass-card {
+        background: rgba(255, 255, 255, 0.95);
+        width: 220px;
+        padding: 30px 20px;
+        text-align: center;
+        border-radius: 4px;
+        box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+        border-top: 3px solid #D4AF37;
+        backdrop-filter: blur(10px);
+        transition: transform 0.3s;
+    }
+
+        .glass-card:hover {
+            transform: translateY(-10px);
+        }
+
+    .card-icon {
+        font-size: 2rem;
+        color: #0F1216;
+        margin-bottom: 10px;
+    }
+
+    .card-number {
+        font-family: 'Cormorant Garamond', serif;
+        font-size: 2.5rem;
+        font-weight: 700;
+        color: #D4AF37;
+    }
+
+    .card-text {
+        font-family: 'Montserrat', sans-serif;
+        font-size: 0.75rem;
+        text-transform: uppercase;
+        letter-spacing: 1px;
+        color: #555;
+        font-weight: 600;
+    }
+
+    /* --- Alt Açıklama --- */
+    .welcome-text-area {
+        text-align: center;
+        padding: 80px 20px 40px;
+        max-width: 900px;
+        margin: 0 auto;
+    }
+
+    .btn-gold {
+        background: transparent;
+        color: #0F1216;
+        border: 2px solid #D4AF37;
+        padding: 15px 40px;
+        font-family: 'Montserrat', sans-serif;
+        text-transform: uppercase;
+        font-weight: 600;
+        letter-spacing: 2px;
+        text-decoration: none;
+        transition: all 0.3s;
+        display: inline-block;
+        margin-top: 30px;
+    }
+
+        .btn-gold:hover {
+            background: #D4AF37;
+            color: #fff;
+        }
+
+    /* DÜZELTME BURADA YAPILDI: @@keyframes */
+    @@keyframes fadeIn {
+        from {
+            opacity: 0;
+            transform: translateY(20px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+</style>
+
+<div class="cinematic-hero">
+    <div class="hero-content">
+        <h1 class="brand-title">MAJESTIC</h1>
+        <div class="brand-subtitle">Hotel & Resorts Collection</div>
+    </div>
+</div>
+
+<div class="floating-stats">
+    <div class="glass-card">
+        <div class="card-icon"><i class="fas fa-glass-martini-alt"></i></div>
+        <div class="card-number">Lounge</div>
+        <div class="card-text">Hizmet Durumu: Açık</div>
+    </div>
+
+    <div class="glass-card">
+        <div class="card-icon"><i class="fas fa-bed"></i></div>
+        <div class="card-number">124</div>
+        <div class="card-text">Toplam Süit</div>
+    </div>
+
+    <div class="glass-card">
+        <div class="card-icon"><i class="fas fa-user-clock"></i></div>
+        <div class="card-number">15</div>
+        <div class="card-text">Bekleyen Check-In</div>
+    </div>
+
+    <div class="glass-card">
+        <div class="card-icon"><i class="fas fa-star"></i></div>
+        <div class="card-number">4.9</div>
+        <div class="card-text">Müşteri Puanı</div>
+    </div>
+</div>
+
+<div class="welcome-text-area">
+    <h3 style="font-family: 'Cormorant Garamond', serif; font-size: 2rem; color:#0F1216;">
+        "Detayların mükemmellikle buluştuğu nokta."
+    </h3>
+    <p style="color: #666; line-height: 1.8; margin-top: 20px;">
+        Majestic Hotel yönetim sistemi, operasyonel süreçlerinizi bir sanat eseri titizliğiyle yönetmenizi sağlar.
+        Müşteri memnuniyetini en üst düzeye çıkarmak için rezervasyonlarınızı buradan kontrol edebilirsiniz.
+    </p>
+
+    <a asp-controller="Reservations" asp-action="Create" class="btn-gold">
+        Rezervasyon Oluştur
+    </a>
+</div>

@@ -1,0 +1,85 @@
+﻿@model OtelRezervasyonSistemi.ViewModels.ReservationVM
+
+<h2>Rezervasyon Ekle</h2>
+
+<form asp-action="Create" method="post">
+
+    <div class="form-group mb-3">
+        <label>Müşteri Seçiniz</label>
+        <select asp-for="Reservation.CustomerId"
+                asp-items="Model.CustomerList"
+                class="form-control">
+            <option value="">-- Müşteri Seçin --</option>
+        </select>
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Otel Seçiniz</label>
+        <select id="hotelDropdown" asp-items="Model.HotelList" class="form-control">
+            <option value="">-- Önce Otel Seçin --</option>
+        </select>
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Oda Seçiniz</label>
+        <select id="roomDropdown"
+                asp-for="Reservation.RoomId"
+                class="form-control" disabled>
+            <option value="">-- Önce Otel Seçin --</option>
+        </select>
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Giriş Tarihi</label>
+        <input asp-for="Reservation.CheckInDate" type="date" class="form-control" />
+    </div>
+
+    <div class="form-group mb-3">
+        <label>Çıkış Tarihi</label>
+        <input asp-for="Reservation.CheckOutDate" type="date" class="form-control" />
+    </div>
+
+    <br />
+    <button type="submit" class="btn btn-primary">Kaydet</button>
+</form>
+
+@section Scripts {
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+
+    <script>
+        $(document).ready(function () {
+            // Otel seçimi değiştiğinde çalışır
+            $("#hotelDropdown").change(function () {
+                var hotelId = $(this).val();
+                var roomSelect = $("#roomDropdown");
+
+                // Oda listesini temizle ve varsayılanı ekle
+                roomSelect.empty();
+                roomSelect.append('<option value="">-- Oda Seçin --</option>');
+
+                if (hotelId) {
+                    // Controller'daki GetRoomsByHotel metoduna git
+                    $.ajax({
+                        url: '/Reservations/GetRoomsByHotel',
+                        type: 'GET',
+                        data: { hotelId: hotelId },
+                        success: function (data) {
+                            // Gelen verileri döngüyle listeye ekle
+                            $.each(data, function (i, room) {
+                                roomSelect.append($('<option></option>').val(room.value).html(room.text));
+                            });
+                            // Oda seçimini aktif yap
+                            roomSelect.prop("disabled", false);
+                        },
+                        error: function () {
+                            alert("Odalar getirilirken hata oluştu.");
+                        }
+                    });
+                } else {
+                    // Otel seçimi kaldırılırsa odayı pasif yap
+                    roomSelect.prop("disabled", true);
+                }
+            });
+        });
+    </script>
+}

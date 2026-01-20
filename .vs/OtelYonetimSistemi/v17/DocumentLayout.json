@@ -1,0 +1,559 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\azimc\\OneDrive\\Masa\u00FCst\u00FC\\OtelYonetimSistemi_230404012-230404036\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Home\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\ReservationsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Shared\\_Layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\ReservationVM.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\RoomsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Hotel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\RoomViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HotelsController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Reservation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\ErrorViewModel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Room.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Data\\AppDbContext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HomeController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\CustomersController.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Migrations\\20260108220300_RoomImageAdded.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Home\\Index.cshtml",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-11T17:38:24.877Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Index.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Index.cshtml",
+              "ViewState": "AgIAAO4AAAAAAAAAAAAQwAgBAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:05:01.816Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ReservationsController.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\ReservationsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\ReservationsController.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\ReservationsController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\ReservationsController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAswDsAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T19:00:41.345Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Index.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN4AAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:18.438Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Create.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Create.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAFQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:15:14.624Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Index.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Index.cshtml",
+              "ViewState": "AgIAAMIAAAAAAAAAAAAQwNwAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:39:57.999Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Index.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Index.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:08.041Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAN0AAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:04:58.016Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ReservationVM.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\ReservationVM.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\ReservationVM.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\ReservationVM.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\ReservationVM.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:15:13.018Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Details.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Details.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:03.41Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RoomsController.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\RoomsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\RoomsController.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\RoomsController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\RoomsController.cs",
+              "ViewState": "AgIAAK8AAAAAAAAAAAA/wAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:55:26.128Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Edit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Edit.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCYAAAAhAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:26.501Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Hotel.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Hotel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Hotel.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Hotel.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Hotel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T20:57:47.891Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Details.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Details.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAABVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T21:30:08.23Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "RoomViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\RoomViewModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\RoomViewModel.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\RoomViewModel.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\ViewModels\\RoomViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABAAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:15:11.819Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Create.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Create.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAIBJwB8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T21:25:46.703Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Edit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACwAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:05.488Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HotelsController.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HotelsController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HotelsController.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HotelsController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HotelsController.cs",
+              "ViewState": "AgIAAGAAAAAAAAAAAAAswGEAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T18:49:02.811Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Create.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Create.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Create.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAIBJwCIAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T20:53:05.113Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Delete.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Rooms\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T21:36:23.72Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "Reservation.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Reservation.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Reservation.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Reservation.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Reservation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAxAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:07:57.667Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Delete.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:11.847Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Details.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Details.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Details.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAIBJwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:13.787Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Delete.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Hotels\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:40:01.894Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Edit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:39:56.246Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Edit.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Reservations\\Edit.cshtml",
+              "ViewState": "AgIAABIAAAAAAAAAAIBJwAAAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:16:07.17Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Details.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Details.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:39:54.481Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Delete.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T22:39:52.606Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:07:54.875Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Room.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Room.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Room.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Room.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Room.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T21:08:01.977Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Customer.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Models\\Customer.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAxwAkAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T20:58:17.291Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Create.cshtml",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Create.cshtml",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Views\\Customers\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-01-08T20:58:29.474Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:39:35.342Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 33,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:39:22.392Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "CustomersController.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\CustomersController.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\CustomersController.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\CustomersController.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Controllers\\CustomersController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAIwCEAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T19:46:29.974Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "20260108220300_RoomImageAdded.cs",
+              "DocumentMoniker": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Migrations\\20260108220300_RoomImageAdded.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Migrations\\20260108220300_RoomImageAdded.cs",
+              "ToolTip": "C:\\Users\\azimc\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Migrations\\20260108220300_RoomImageAdded.cs",
+              "RelativeToolTip": "..\\..\\..\\source\\repos\\OtelRezervasyonSistemi\\OtelRezervasyonSistemi\\Migrations\\20260108220300_RoomImageAdded.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-08T22:03:00.453Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

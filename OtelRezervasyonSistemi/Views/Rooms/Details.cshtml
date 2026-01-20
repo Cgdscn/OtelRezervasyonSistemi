@@ -1,0 +1,24 @@
+﻿@model OtelRezervasyonSistemi.Models.Room
+
+<h2>Oda Detayı</h2>
+
+@if (!string.IsNullOrEmpty(Model.ImagePath))
+{
+    <img src="~/images/@Model.ImagePath" width="300" style="border: 1px solid #ddd; padding: 5px; border-radius: 5px;" />
+}
+else
+{
+    <p><em>Bu odaya ait resim bulunmamaktadır.</em></p>
+}
+
+<hr />
+
+<p><strong>Oda No:</strong> @Model.RoomNumber</p>
+<p><strong>Kapasite:</strong> @Model.Capacity</p>
+<p><strong>Fiyat:</strong> @Model.Price ₺</p>
+<p><strong>Otel:</strong> @Model.Hotel?.Name</p>
+
+<br />
+<a asp-action="Index" class="btn btn-secondary">Geri Dön</a>
+<a asp-action="Edit" asp-route-id="@Model.RoomId" class="btn btn-warning">Düzenle</a>
+

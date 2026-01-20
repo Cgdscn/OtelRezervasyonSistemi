@@ -1,0 +1,222 @@
+﻿<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - Majestic</title>
+
+    <link rel="stylesheet" href="~/lib/bootstrap/dist/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/site.css" asp-append-version="true" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@300;400;600;700&family=Montserrat:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" />
+
+    <style>
+        :root {
+            --majestic-dark: #0F1216;
+            --majestic-gold: #D4AF37;
+            --paper-light: #F9F9F9;
+        }
+
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--paper-light);
+            color: #333;
+            display: flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+
+        /* --- NAVBAR (ÜST MENÜ) --- */
+        .navbar-majestic {
+            background-color: rgba(15, 18, 22, 0.95);
+            backdrop-filter: blur(10px);
+            padding: 20px 0;
+            border-bottom: 1px solid rgba(212, 175, 55, 0.15);
+            transition: all 0.3s ease;
+        }
+
+        /* LOGO YOK - Sadece Tipografi */
+        .navbar-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.8rem;
+            font-weight: 400;
+            color: #fff !important;
+            letter-spacing: 5px;
+            text-transform: uppercase;
+            padding: 0;
+            margin-right: 50px;
+        }
+
+            .navbar-brand:hover {
+                color: var(--majestic-gold) !important;
+                transition: 0.3s;
+            }
+
+        /* Menü Linkleri */
+        .nav-link {
+            color: rgba(255,255,255,0.6) !important;
+            font-weight: 400;
+            font-size: 0.8rem;
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin: 0 15px;
+            transition: all 0.4s ease;
+            position: relative;
+        }
+
+            .nav-link:hover, .nav-link.active {
+                color: #fff !important;
+            }
+
+            .nav-link::before {
+                content: '';
+                position: absolute;
+                width: 0;
+                height: 1px;
+                background: var(--majestic-gold);
+                bottom: -5px;
+                left: 50%;
+                transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+                transform: translateX(-50%);
+            }
+
+            .nav-link:hover::before, .nav-link.active::before {
+                width: 100%;
+            }
+
+        /* Rezervasyon Linki (Sağ Taraf) */
+        .btn-nav-reserve {
+            color: var(--majestic-gold);
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 1.1rem;
+            font-style: italic;
+            text-decoration: none;
+            border-bottom: 1px solid transparent;
+            transition: 0.3s;
+            padding: 0;
+            margin-left: 20px;
+        }
+
+            .btn-nav-reserve:hover {
+                color: #fff;
+                border-bottom: 1px solid var(--majestic-gold);
+            }
+
+        /* --- İÇERİK ALANI --- */
+        .container-wrapper {
+            flex: 1;
+            padding-top: 50px;
+            padding-bottom: 50px;
+        }
+
+        /* --- FOOTER --- */
+        .footer-majestic {
+            background-color: var(--majestic-dark);
+            color: #666;
+            padding: 60px 0 30px;
+            margin-top: auto;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 0.85rem;
+            letter-spacing: 0.5px;
+            border-top: 1px solid rgba(255,255,255,0.05);
+        }
+
+        .footer-brand {
+            font-family: 'Cormorant Garamond', serif;
+            font-size: 2rem;
+            color: #fff;
+            letter-spacing: 3px;
+            margin-bottom: 20px;
+            display: block;
+        }
+
+        .footer-link {
+            color: #888;
+            text-decoration: none;
+            display: block;
+            margin-bottom: 12px;
+            transition: 0.3s;
+        }
+
+            .footer-link:hover {
+                color: var(--majestic-gold);
+            }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <nav class="navbar navbar-expand-md navbar-dark navbar-majestic sticky-top">
+            <div class="container-fluid px-5">
+
+                <a class="navbar-brand" asp-controller="Home" asp-action="Index">
+                    MAJESTIC
+                </a>
+
+                <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent" style="border:none;">
+                    <span class="navbar-toggler-icon"></span>
+                </button>
+
+                <div class="collapse navbar-collapse" id="navbarContent">
+                    <ul class="navbar-nav mx-auto mb-2 mb-lg-0 align-items-center">
+                        <li class="nav-item"><a class="nav-link" asp-controller="Home" asp-action="Index">Ana Sayfa</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Hotels" asp-action="Index">Oteller</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Rooms" asp-action="Index">Odalar</a></li>
+                        <li class="nav-item"><a class="nav-link" asp-controller="Customers" asp-action="Index">Müşteriler</a></li>
+                    </ul>
+
+                    <div class="d-flex align-items-center">
+                        <a class="btn-nav-reserve" asp-controller="Reservations" asp-action="Index">
+                            Rezervasyon Yönetimi &rarr;
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <div class="container container-wrapper">
+        <main role="main" class="pb-3">
+            @RenderBody()
+        </main>
+    </div>
+
+    <footer class="footer-majestic">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-md-5 mb-4">
+                    <span class="footer-brand">MAJESTIC</span>
+                    <p>Global standartlarda otel yönetim sistemleri.<br>Minimalist, Hızlı, Güvenli.</p>
+                </div>
+
+                <div class="col-md-2 mb-4"></div>
+
+                <div class="col-md-5 mb-4 d-flex justify-content-md-end gap-5">
+                    <div>
+                        <a class="footer-link" asp-controller="Hotels" asp-action="Index">Oteller</a>
+                        <a class="footer-link" asp-controller="Rooms" asp-action="Index">Odalar</a>
+                    </div>
+                    <div>
+                        <a class="footer-link" asp-controller="Customers" asp-action="Index">Müşteriler</a>
+                        <a class="footer-link" asp-controller="Reservations" asp-action="Index">Rezervasyonlar</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="text-center mt-5 pt-4" style="border-top: 1px solid rgba(255,255,255,0.03); color: #444;">
+                <small>&copy; 2026 MAJESTIC SYSTEMS.</small>
+            </div>
+        </div>
+    </footer>
+
+    <script src="~/lib/jquery/dist/jquery.min.js"></script>
+    <script src="~/lib/bootstrap/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="~/js/site.js" asp-append-version="true"></script>
+    @await RenderSectionAsync("Scripts", required: false)
+</body>
+</html>
